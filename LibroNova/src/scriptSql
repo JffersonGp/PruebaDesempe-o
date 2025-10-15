@@ -1,0 +1,46 @@
+CREATE DATABASE libroNova;
+Use libroNova;
+
+CREATE TABLE books(
+isbn int PRIMERY KEY UNIQUE NOT NULL,
+title varchar(50) NOT NULL,
+author varchar(50) NOT NULL,
+category varchar(15),
+copiesAvailable int NOT NULL,
+referencePrice decimal NOT NULL,
+isActive boolean
+);
+
+CREATE TABLE users(
+id int PRIMERY KEY UNIQUE NOT NULL,
+name varchar(20) NOT NULL,
+email varchar(50) NOT NULL,
+rol
+);
+
+
+CREATE TABLE loans(
+id int PRIMERY KEY UNIQUE NOT NULL,
+user_id int,
+book_isbn int,
+loan_date TIMESTAMP DEFAULT CURRENT_TIMESTAMP,
+FOREIGN KEY (user_id) REFERENCES users(id),
+FOREIGN KEY (book_isbn) REFERENCES books(isbn)
+);
+
+CREATE TABLE partners(
+id INT AUTO_INCREMENT PRIMARY KEY,
+name VARCHAR(100) NOT NULL,
+active BOOLEAN DEFAULT TRUE
+);
+
+
+INSERT INTO books (title, author, stock) VALUES
+('El Quijote', 'Cervantes', 3),
+('Cien años de soledad', 'García Márquez', 2),
+('La Odisea', 'Homero', 1);
+
+INSERT INTO members (name, active) VALUES
+('Ana', TRUE),
+('Luis', TRUE),
+('Carlos', FALSE);

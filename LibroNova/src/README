@@ -1,0 +1,45 @@
+# 📚 LibroNova – Library Management System
+
+A simple **Java SE desktop application** for managing a library’s books, members, and loans.
+Developed as part of the **Performance Test - Module 5.1 (Java)** for the Riwi training program.
+
+## 🚀 Project Overview
+
+**LibroNova** allows a library to register books, manage members, and record loans.
+The system uses **JDBC + MySQL**, follows a **layered architecture**, and provides a **JOptionPane GUI** for user interaction.
+
+
+## 🏗️ Project Structure
+
+src/
+├── config/
+│ ├── DbConfig.java
+├── model/
+│ ├── BookModel.java
+│ ├── LoanModel.java
+│ ├── PartnerModel.java
+│ └── UserModel.java
+├── dao/
+│ ├── BookDao.java
+│ ├── LoanDao.java
+│ └── UserDao.java
+│
+├── service/
+  ├── BookService.java
+  ├── LoanServices.java
+  └──UserServices.java
+├── controller/
+│
+└── Main.java
+properties.database
+
+## 🧠 Technologies Used
+
+- **Java SE 17+**
+- **MySQL 8+**
+- **JDBC**
+- **JOptionPane** (Swing)
+- **Maven (optional)**
+- **Git & GitHub**
+
+## ⚙️ Database Configuration
